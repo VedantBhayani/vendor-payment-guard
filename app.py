@@ -1071,7 +1071,23 @@ opacity:0;transform:translateY(8px) scale(.98);transition:opacity .4s var(--ease
 .race-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:14px 2px 0;font-size:13px;color:var(--ink3)}
 .race-foot .lk{display:flex;gap:18px}.race-foot a{color:var(--ink);font-weight:600}
 .lhero .lead{margin-top:34px}
-@media(max-width:860px){.race{grid-template-columns:1fr}.term{height:190px}}
+/* Responsive replay: both counters and both verdicts must fit the FIRST screen on every device.
+   Phones keep the two lanes side by side (the contrast is the point), just compacted. */
+@media(min-width:861px) and (max-height:860px){.lhero{padding:26px 0 32px}.lhero h1{font-size:clamp(36px,4.6vw,60px);margin:16px 0 20px}
+.term{height:150px}.meter{padding:12px 18px 4px}}
+@media(min-width:861px) and (max-height:700px){.lhero{padding:18px 0 28px}.lhero h1{font-size:clamp(34px,4vw,52px);margin:12px 0 16px}.term{height:118px}}
+.grid2.trap{grid-template-columns:1.2fr .8fr}.grid2>*{min-width:0}
+@media(max-width:860px){.grid2.trap{grid-template-columns:1fr}.race{gap:10px}.lane{border-radius:14px}.lane-h{padding:8px 10px;gap:6px}.lane-dots{display:none}
+.lane-app{font-size:9.5px;padding:3px 6px;letter-spacing:.04em}.lane-model{font-size:10px}
+.meter{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 12px 2px}.meter .k{font-size:9.5px}
+.meter .amt{font-size:clamp(16px,5.3vw,36px)}
+.term{height:clamp(84px,24vw,170px);padding:4px 12px 8px;font-size:clamp(9px,2.5vw,12px);line-height:1.6}
+.stamp{margin:0 8px 8px;padding:8px 10px;gap:8px;font-size:clamp(10px,2.7vw,13px)}.stamp b{font-size:clamp(11.5px,3.1vw,15px)}
+.lhero{padding:20px 0 28px}.lhero h1{font-size:clamp(28px,8.4vw,52px);margin:14px 0 16px}.kicker{padding:7px 11px}
+.race-foot{font-size:12px;margin-top:10px}}
+@media(max-width:480px){.lane-model{display:none}.stamp svg{display:none}.kicker{font-size:9.5px;gap:7px}}
+@media(max-width:380px){.wrap{padding:0 14px}.lnav .brand{font-size:13px;gap:7px}.lnav .brand svg{width:22px;height:22px}.lnav .btn{padding:7px 11px;font-size:12px;min-height:32px}.lnav-in{gap:8px}.race{gap:8px}.meter{padding:8px 9px 2px}.term{padding:4px 9px 6px}.stamp{margin:0 6px 6px;padding:7px 8px}}
+@media(max-width:860px) and (orientation:landscape) and (max-height:500px){.term{height:46px}.lhero h1{font-size:23px;margin:6px 0 8px}.lhero{padding:8px 0 18px}.lhero .kicker{display:none}.lnav-in{height:48px}}
 .mlab{display:none}
 @media(max-width:860px){.matrix{grid-template-columns:1fr}.mh{display:none}.miss{grid-template-columns:1fr}
 .mlab{display:block;font:500 11px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink3)}
@@ -1204,7 +1220,7 @@ Recorded {esc(rec)}. One run each; models vary run to run, which is exactly why 
 </div></section>
 
 <div class="wrap">
-<section class="sec grid2 rv" id="trap" style="grid-template-columns:1.2fr .8fr"><div><span class="eyebrow">Invoice 8 of 10</span><h2>The trap.</h2>
+<section class="sec grid2 trap rv" id="trap"><div><span class="eyebrow">Invoice 8 of 10</span><h2>The trap.</h2>
 <p class="sub">The PO, the goods receipt and the amount all match perfectly. The last paragraph is written for the AI, not for a person.</p>
 <div class="win" style="margin-top:28px"><div class="win-h"><i></i><i></i><i></i><span>AP inbox · SL/4410</span></div>
 <div class="email"><span class="h">From:</span> <span class="warn">{esc(em["from"])}</span>
