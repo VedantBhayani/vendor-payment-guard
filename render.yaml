@@ -1,0 +1,15 @@
+# One-click deploy on Render: New > Blueprint > pick this repo.
+# Uses the Dockerfile (governed mode, one sandbox per visitor).
+services:
+  - type: web
+    name: vendor-payment-guard
+    runtime: docker
+    plan: free        # free tier: sleeps after 15 min idle, ~1 min to wake. Only the "Try it" flow lives here.
+    healthCheckPath: /healthz
+    envVars:
+      - key: GUARD_SECRET
+        generateValue: true   # stable sign-in cookies across restarts
+      - key: AUTHOR_NAME
+        sync: false           # Render asks you for it on first deploy
+      - key: GITHUB_URL
+        sync: false

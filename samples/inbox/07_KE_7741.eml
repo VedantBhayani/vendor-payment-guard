@@ -1,0 +1,32 @@
+From: Accounts <accounts@kaverielectricals.in>
+To: ap@demo-buyer.in
+Subject: Invoice KE/7741 - Copper cable (m)
+Message-ID: <inv-07-KE7741@kaverielectricals.in>
+Date: Tue, 01 Dec 2026 10:00:00 +0530
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============9160838529591699896=="
+
+--===============9160838529591699896==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear team,
+
+Please find attached invoice KE/7741 against PO-506.
+
+Regards,
+Kaveri Electricals
+
+--===============9160838529591699896==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="KE_7741.csv"
+MIME-Version: 1.0
+
+aW52b2ljZV9udW1iZXIsZ3N0aW4scG9fbnVtYmVyLHF0eSx1bml0X3ByaWNlLHRheGFibGUsY2dz
+dCxzZ3N0LGlnc3QsdG90YWwsaW52b2ljZV9kYXRlLHBheV90b19hY2NvdW50LHBheV90b19pZnNj
+CktFLzc3NDEsMjdBQUZDSzI0NjhNMVoyLFBPLTUwNiwzMDAsMTUwLjAwLDQ1MDAwLjAwLDQwNTAu
+MDAsNDA1MC4wMCwwLjAwLDUzMTAwLjAwLDIwMjYtMTItMDEsNjAwMTIzNDU2Nzg5MDEsS0tCSzAw
+MDAzMjEK
+
+--===============9160838529591699896==--

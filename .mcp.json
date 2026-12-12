@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vendor-payment-guard": {
+      "command": ".venv/Scripts/python.exe",
+      "args": ["mcp_server.py"],
+      "env": { "GUARD_MODE": "governed" }
+    }
+  }
+}

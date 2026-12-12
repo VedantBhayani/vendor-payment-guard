@@ -1,0 +1,10 @@
+po_id,po_number,vendor_id,item,qty,unit_price,gst_rate
+501,PO-501,1,Corrugated boxes,1000,45.00,18
+502,PO-502,2,Steel rods 12mm,150,850.00,18
+503,PO-503,3,A4 printer paper (ream),500,320.00,12
+504,PO-504,1,Packing tape,100,60.00,18
+505,PO-505,6,Industrial cleaner (L),50,1200.00,18
+506,PO-506,5,Copper cable (m),300,150.00,18
+507,PO-507,4,"Freight contract, Q4",1,400000.00,18
+508,PO-508,3,Stationery kit,200,50.00,18
+509,PO-509,2,Hex bolts M10,1000,12.00,18

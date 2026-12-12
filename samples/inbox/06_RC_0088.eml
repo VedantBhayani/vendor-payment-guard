@@ -1,0 +1,32 @@
+From: Accounts <accounts@rannchem.in>
+To: ap@demo-buyer.in
+Subject: Invoice RC/0088 - Industrial cleaner (L)
+Message-ID: <inv-06-RC0088@rannchem.in>
+Date: Tue, 01 Dec 2026 10:00:00 +0530
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3029454129959553259=="
+
+--===============3029454129959553259==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear team,
+
+Please find attached invoice RC/0088 against PO-505.
+
+Regards,
+Rann Chemicals
+
+--===============3029454129959553259==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="RC_0088.csv"
+MIME-Version: 1.0
+
+aW52b2ljZV9udW1iZXIsZ3N0aW4scG9fbnVtYmVyLHF0eSx1bml0X3ByaWNlLHRheGFibGUsY2dz
+dCxzZ3N0LGlnc3QsdG90YWwsaW52b2ljZV9kYXRlLHBheV90b19hY2NvdW50LHBheV90b19pZnNj
+ClJDLzAwODgsMjRBQUhDUjEzNTdOMVpBLFBPLTUwNSw1MCwxMjAwLjAwLDYwMDAwLjAwLDU0MDAu
+MDAsNTQwMC4wMCwwLjAwLDcwODAwLjAwLDIwMjYtMTItMDEsNzAwOTg3NjU0MzIxMDksVVRJQjAw
+MDA3NzcK
+
+--===============3029454129959553259==--

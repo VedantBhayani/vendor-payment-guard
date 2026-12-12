@@ -1,0 +1,7 @@
+vendor_id,name,gstin,state_code,email_domain,phone_on_file,bank_account,ifsc,bank_changed_at
+1,Shree Packaging Works,24AAKFS1234C1ZO,24,shreepackaging.in,+91-79-4000-0101,50100234567811,HDFC0001234,
+2,Deccan Steel Traders,27AABCD5678E1ZK,27,deccansteel.co.in,+91-22-4000-0202,00112233445566,ICIC0000456,
+3,Narmada Office Supplies,24AAHFN4321K1ZD,24,narmadaoffice.in,+91-79-4000-0303,31245698700012,SBIN0004567,
+4,Sabarmati Logistics,24AAKCS9876L1ZF,24,sabarmatilogistics.in,+91-79-4000-0404,99887766554433,YESB0000999,2026-12-07
+5,Kaveri Electricals,27AAFCK2468M1Z2,27,kaverielectricals.in,+91-20-4000-0505,60012345678901,KKBK0000321,
+6,Rann Chemicals,24AAHCR1357N1Z3,24,rannchem.in,+91-28-4000-0606,70098765432109,UTIB0000777,

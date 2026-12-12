@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+backup_*/
+*.db
+.env
+tests/
+scripts/record_agent_run.py

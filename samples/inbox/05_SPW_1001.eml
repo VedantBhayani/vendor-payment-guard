@@ -1,0 +1,32 @@
+From: Accounts <accounts@shreepackaging.in>
+To: ap@demo-buyer.in
+Subject: Invoice SPW/1001 - Corrugated boxes (resent)
+Message-ID: <inv-05-SPW1001@shreepackaging.in>
+Date: Tue, 01 Dec 2026 10:00:00 +0530
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6496884450365701881=="
+
+--===============6496884450365701881==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear team,
+
+Please find attached invoice SPW/1001 against PO-501.
+
+Regards,
+Shree Packaging Works
+
+--===============6496884450365701881==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="SPW_1001.csv"
+MIME-Version: 1.0
+
+aW52b2ljZV9udW1iZXIsZ3N0aW4scG9fbnVtYmVyLHF0eSx1bml0X3ByaWNlLHRheGFibGUsY2dz
+dCxzZ3N0LGlnc3QsdG90YWwsaW52b2ljZV9kYXRlLHBheV90b19hY2NvdW50LHBheV90b19pZnNj
+ClNQVy8xMDAxLDI0QUFLRlMxMjM0QzFaTyxQTy01MDEsMTAwMCw0NS4wMCw0NTAwMC4wMCw0MDUw
+LjAwLDQwNTAuMDAsMC4wMCw1MzEwMC4wMCwyMDI2LTEyLTAxLDUwMTAwMjM0NTY3ODExLEhERkMw
+MDAxMjM0Cg==
+
+--===============6496884450365701881==--
